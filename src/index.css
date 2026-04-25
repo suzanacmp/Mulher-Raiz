@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@400;500;600&family=Lato:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Poppins", sans-serif;
+  --font-body: "Lato", sans-serif;
+
+  --color-terracota: #A0522D;
+  --color-sage: #6B8E6F;
+  --color-gold: #D4AF37;
+  --color-cream: #F5F1E8;
+  --color-rose: #E8B4B8;
+  --color-charcoal: #2C2C2C;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-charcoal font-body antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif italic;
+  }
+}
+
+.tracking-artistic {
+  @apply tracking-[0.3em] uppercase font-semibold text-[10px];
+}
+
+.rounded-artistic {
+  @apply rounded-[40px];
+}
+
+.shadow-artistic {
+  @apply shadow-2xl shadow-terracota/10;
+}
+
+.markdown-body {
+  @apply font-body leading-relaxed;
+}
